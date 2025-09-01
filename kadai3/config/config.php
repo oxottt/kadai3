@@ -1,9 +1,9 @@
 <?php
 return [
     'amoCRM' => [
-        'subdomain' => 'testdevop',
-        'client_id' => 'edd82ac7-3aec-40f1-a412-61f785aa46df',
-        'client_secret' => 'Sf6CJ0iWMGHsh70n4Y52MUoyfXSYVpsZ3WxNU4mpWSvWpmqi4loqvVxfdvJXdTIw',
+        'subdomain' => '1',
+        'client_id' => '2',
+        'client_secret' => '3',
         'redirect_uri' => 'http://localhost:8000/amo-auth.php',
         'auth_code' => ''
     ],

@@ -3,11 +3,11 @@
 
 return [
     'amoCRM' => [
-        'subdomain' => 'yourdomain', // ваш поддомен amoCRM
+        'subdomain' => 'yourdomain', 
         'client_id' => 'your_client_id',
         'client_secret' => 'your_client_secret',
         'redirect_uri' => 'https://your-site.com/amo-auth.php',
-        'auth_code' => '' // будет установлен при авторизации
+        'auth_code' => '' 
     ],
     
     'custom_fields' => [
